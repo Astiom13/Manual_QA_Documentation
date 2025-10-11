@@ -1,0 +1,37 @@
+ID: 2
+Module: Checkout / Payment
+Type: Negative / Integration / UI
+Priority: High
+
+Preconditions
+
+Cart has at least one item.
+
+Device/browser supports Google Pay; Google account is signed in.
+
+Sandbox/test environment; gateway set to return issuer decline (e.g., test card that triggers Do Not Honor).
+
+
+Step No 1: Open checkout page.
+Expected Result: Page loads; item and totals are visible; Google Pay button enabled.
+
+Step No 2: Click on the Google Pay button.
+Expected Result: Google Pay window opens without delay.
+
+Step No 3: Select the decline-scenario test card from wallet and confirm payment.
+Expected Result: Loading indicator shows; payment processes.
+
+Step No 4: Gateway simulates issuer decline.
+Expected Result: Google Pay returns failure to merchant.
+
+Step No 5: Observe app response.
+Expected Result: Inline, user-friendly error shows (e.g., “Payment was declined. Try another card.”); no crash/freeze.
+
+Step No 6: Verify order state on DB (if accessible).
+Expected Result: No order created or order remains Unpaid; cart remains intact.
+
+Step No 7: Retry path: choose a different valid card or payment method.
+Expected Result: User can successfully retry; button re-enabled; no duplicate attempts locked.
+
+Step No 8: Verify email/notifications.
+Expected Result: No confirmation email sent for the declined attempt (optional failure notice per spec); Confirmation email sent for the successful attempt.

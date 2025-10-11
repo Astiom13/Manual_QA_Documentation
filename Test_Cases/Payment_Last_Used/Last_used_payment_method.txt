@@ -1,0 +1,29 @@
+Test Case ID: 3
+Module: Checkout / Payment
+Feature: Last Used Payment Method
+Test Type: Functional / UI / Usability
+Priority: Medium
+
+Preconditions
+
+User has a registered account.
+
+User has previously completed at least one successful payment (e.g., via Google Pay/Apple Pay or  Card).
+
+'Save payment method' feature is enabled in the system settings or/and user profile.
+
+
+Step No 1: Log in to the application with a valid user account.
+Expected Result: User is successfully logged in and redirected to the store or homepage.
+
+Step No 2: Add any available product(s) to the cart and proceed to the checkout page.
+Expected Result: Checkout page loads successfully with added item(s).
+
+Step No 3: Observe payment options.
+Expected Result: All available payment options are displayed; the “last used” method is preselected by default.
+
+Step No 4: Complete purchase with “last used” method.
+Expected Result: Transaction completes successfully using the remembered method.
+
+Step No 5: Optionally, switch to a different payment method and complete payment.
+Expected Result: System updates the “last used” record to this new method for future sessions.

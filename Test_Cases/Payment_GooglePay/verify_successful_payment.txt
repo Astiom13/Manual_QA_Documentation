@@ -1,0 +1,44 @@
+💳 Test Case: Verify Successful Payment via Google Pay
+
+Test Case ID: 1
+Module: Checkout / Payment
+Feature: Google Pay Integration
+Test Type: Functional / Integration / UI
+Priority: High
+Precondition:
+
+User has at least one items in cart.
+
+Device or browser supports Google Pay (Android / Chrome).
+
+User is logged in to Google Pay with at least one valid card.
+
+Merchant and Google Pay environment configured correctly (test mode or sandbox).
+
+
+Step No 1: Open the checkout page with a valid cart.
+Expected Result: Checkout page loads successfully with all totals displayed.
+
+Step No 2: Verify that the Google Pay button is visible and enabled.
+Expected Result: Google Pay button is displayed with correct logo and style per branding guidelines.
+
+Step No 3: Tap or click the Google Pay button.
+Expected Result: The Google Pay payment window opens smoothly without delay.
+
+Step No 4: Select a saved card from the Google Pay wallet.
+Expected Result: Card details (last 4 digits, issuer, type) are shown correctly.
+
+Step No 5: (Optional) Select or confirm shipping address and shipping method, if requested.
+Expected Result: Selected address and method appear, and total updates if shipping affects price.
+
+Step No 6: Confirm payment in the Google Pay.
+Expected Result: A loading indicator appears; Google Pay processes payment.
+
+Step No 7: Observe the checkout result.
+Expected Result: User is redirected to an Order Confirmation page with: order number, amount, and “Payment Successful” message.
+
+Step No 8: Verify backend or database (if accessible)
+Expected Result: Transaction recorded with correct token, amount, and “Paid” status.
+
+Step No 9: Check that a confirmation email or in-app receipt is received.
+Expected Result: Email or in-app confirmation sent with correct order and payment details.

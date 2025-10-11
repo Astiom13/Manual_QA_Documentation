@@ -1,0 +1,40 @@
+Test Case ID: 4
+Module: Checkout / Payment
+Feature: Last Used Payment Method
+Test Type: Negative / Functional / UI
+Priority: High
+
+Preconditions
+
+User is logged in and has previously completed a successful purchase (e.g., using a credit card or Google Pay/Apple Pay).
+
+That payment method has since become unavailable due to one of the following:
+
+- The saved card expired or was deleted.
+
+- The Google Pay / Apple Pay wallet was removed.
+
+- The method is no longer supported in the user’s region.
+
+User has at least one alternative payment method available (e.g., PayPal or another card).
+
+Step No 1: Log in to the application with a valid user account.
+Expected Result: User logs in successfully.
+
+Step No 2: Add an item to the cart and proceed to the checkout page.
+Expected Result: Checkout page loads with added item visible.
+
+Step No 3: Observe the payment method section.
+Expected Result: The last used (now invalid) method is preselected.
+
+Step No 4: Try to purchase with “last used” method.
+Expected Result: System checks payment method availability and receives an error/invalid status for that method.
+
+Step No 5: Observe UI behavior after failed payment.
+Expected Result: A clear message appears (e.g., “Your last used payment method is no longer available”).
+
+Step No 6: Verify fallback logic.
+Expected Result: Another valid payment option (e.g., “Credit Card” or “PayPal”) is shown.
+
+Step No 7: Select an alternative valid payment method and complete the purchase.
+Expected Result: Payment completes successfully; system updates this new method as the new “last used” method.
