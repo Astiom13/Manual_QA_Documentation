@@ -1,0 +1,26 @@
+Bug ID: 3
+Summary: Payment succeeds even when user enters an invalid or incorrect card number.
+
+Severity: Critical
+Priority: Highest
+Status: New
+Environment: Platform: Web Checkout (Production), Browser: Chrome 141.0, OS: macOS 15.1.
+
+Steps to Reproduce:
+
+1- Go to the application store page.
+
+2- Select any product and proceed to payment.
+
+3- In the Checkout page select "Card" as a payment method.
+
+4- In the Card Number field, enter an invalid number (e.g., 1234 5678 9012 3456).
+
+5- Fill in other fields with any valid data (expiry, CVV, name).
+
+6- Click "Pay Now" button.
+
+
+Actual Result: The system accepts the invalid card number, processes the transaction, and displays: “Payment Successful.” message. Order confirmation email is sent, and payment record is created in the database with status PAID.
+
+Expected Result: Card should be validated and rejected due to invalid input and displayed an error message, e.g.: “Invalid card number. Please check and try again.”. No transaction or order should be created.

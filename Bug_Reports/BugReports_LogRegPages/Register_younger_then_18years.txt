@@ -1,0 +1,30 @@
+Bug ID: 2
+Summary: System allows registration for users younger than 18 years old
+
+Severity: High
+Priority: High
+Status: New
+Environment: Web prod, Chrome, iOS 18 app
+
+Steps to Reproduce:
+
+1- Open the Registration Page.
+
+2- Fill in valid data for all required fields (name, email, password).
+
+3- In the "Date of Birth" field, enter a birth date that makes the user younger than 18 (e.g., 15/07/2012).
+
+4- Submit the registration form.
+
+5- Observe the system’s response.
+
+Actual Result: Registration is completed successfully.
+	       The system accepts the underage user and creates a valid account.
+               User can log in and access all standard features.
+
+Expected Result: Registration should be blocked for users under 18 years old.
+		 The system should display a clear validation message such as:
+		 “You must be at least 18 years old to create an account.”
+		 No user record should be created in the database.
+
+Evidence: Screenshot: underage_registration_success.png, API Response Log: POST /register returns 200 OK, Console Log: No validation errors triggered.
