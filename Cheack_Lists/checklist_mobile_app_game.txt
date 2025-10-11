@@ -1,0 +1,143 @@
+			1- Launch & Installation
+
+ Game installs successfully from the App Store / TestFlight / .ipa build.
+
+ Game icon appears correctly on the home screen.
+
+ Game launches without crashes or long load times.
+
+ Splash screen and loading indicators display correctly.
+
+ Game version and build number are visible in settings/about screen.
+
+			2- Game starts with correct intro screen (menu, logo, loading).
+
+ New players can start the game without login (if applicable).
+
+ Returning players can resume via account or cloud save.
+
+ Tutorials or onboarding steps trigger correctly on first launch.
+
+ Skip and replay options for tutorial are available and work.
+
+			3- Main Menu & Navigation
+
+ Main menu loads all sections (Play, Settings, Store, Profile, etc.).
+
+ Buttons are responsive and correctly linked to respective screens.
+
+ Background music and UI sounds play as expected.
+
+ User can navigate back from submenus without app crash or freeze.
+
+ UI layout is correct across all supported iPhone models (including notch and Dynamic Island).
+
+			4- Gameplay Start
+
+“Start Game” button launches the correct level or mode.
+
+ Game level loads without visual glitches or missing assets.
+
+ Player spawn point and camera angle are correct.
+
+ Initial HUD (health, score, timer, etc.) displays correctly.
+
+ Game controls (touch, tilt, or virtual buttons) are responsive.
+
+			5- Core Gameplay Flow
+
+ Player can move, jump, attack, or interact as intended.
+
+ Game objectives (missions, checkpoints, puzzles) trigger correctly.
+
+ Collision detection works (no walking through walls, falling through floors).
+
+ AI/enemy behavior functions correctly.
+
+ Game physics are consistent with design (gravity, speed, etc.).
+
+ Sound effects match player and environment actions.
+
+ Scoring, health, and experience update properly.
+
+			6- Level Progression & Save System
+
+ Level completion triggers correct results/score screen.
+
+ Progress is saved locally and/or in the cloud.
+
+ Player can resume from last checkpoint.
+
+ Unlocking new levels or rewards works correctly.
+
+ Save data remains intact after game restart or device reboot.
+
+			7- Pause / Resume Flow
+
+Game pauses correctly when user presses the pause button.
+
+ Timer and animations stop during pause.
+
+ Resume restores exact gameplay state.
+
+ Pausing works during active gameplay, menu, and cutscenes.
+
+ Backgrounding the app (home button / swipe up) pauses the game.
+
+			8- In-App Purchases & Currency
+
+ In-app purchases initiate correctly and complete successfully.
+
+ Currency balance updates after purchase.
+
+ Failed transactions show appropriate error messages.
+
+ Purchased items appear in inventory.
+
+ Double-purchase prevention logic works.
+
+			9- Performance & Stability
+
+ FPS (frames per second) stays stable throughout gameplay.
+
+ No crashes, freezes, or memory leaks occur.
+
+ Loading times are within acceptable range.
+
+ Game runs smoothly after long sessions (>30 minutes).
+
+ App handles interruptions (calls, notifications) gracefully.
+
+			10- UX / Visual / Audio
+
+Text and fonts are readable and correctly aligned.
+
+ Buttons are large enough and touch-sensitive areas are accurate.
+
+ No overlapping UI elements or cropped text.
+
+ Background music loops correctly and doesn’t cut off.
+
+ Sound effects and volume controls work as expected.
+
+			11- Exit & Re-entry
+
+ User can exit to main menu or quit the app gracefully.
+
+ Game state restores correctly when reopening the app.
+
+ Cloud synchronization happens automatically if connected to Wi-Fi.
+
+ Logout and re-login functions work properly.
+
+			12- Device & OS Compatibility
+
+ Game works on all targeted iOS versions (e.g., iOS 16–18).
+
+ No UI clipping or scaling issues on various iPhone screen sizes.
+
+ Game behaves correctly in both portrait and landscape (if supported).
+
+ Battery usage and temperature stay within normal limits.
+
+ Game handles low storage, low memory, and low battery states gracefully.

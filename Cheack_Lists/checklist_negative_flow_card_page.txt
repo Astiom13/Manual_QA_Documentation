@@ -1,0 +1,95 @@
+			1- Empty / Missing Input
+
+ Leave the card number field empty and try to proceed — proper “Required field” message should appear.
+
+ Leave all fields (card number, expiry, CVV) empty and verify form behavior.
+
+ Focus out of an empty field — inline validation should trigger.
+
+			2- Invalid Characters
+
+ Enter alphabetic characters (e.g., abcd efgh) — should be rejected or trigger error.
+
+ Enter special characters (e.g., !@#$%^&*) — field should not accept them.
+
+ Paste text with mixed characters (1234abcd5678) — should show error or sanitize input.
+
+ Enter emoji or spaces in unexpected positions — must not crash or accept input.
+
+			3- Invalid Length
+
+ Enter fewer than the minimum digits (e.g., 5–10 digits) — should show “Incomplete card number” error.
+
+ Enter more digits than allowed (e.g., 20+) — extra digits should be truncated or rejected.
+
+ Verify behavior when deleting digits from a valid card number — should revert to “Incomplete” state.
+
+
+			4- Invalid Card Format
+
+ Enter a number not matching any valid BIN pattern (e.g., 1111 1111 1111 1111).
+
+ Enter random digits — ensure correct validation (“Invalid card number”).
+
+ Use known invalid test numbers (e.g., 1234 5678 9012 3456) — should fail.
+
+			5- Expired / Future Date Errors
+
+ Enter an expiry date that has already passed (e.g., 01/23).
+
+ Enter an invalid month (00 or 13).
+
+ Enter a valid month but wrong year format (e.g., 12/222).
+
+ Enter non-numeric expiry — field should reject input.
+
+			6- Invalid CVV Input
+
+ Enter fewer digits than required (e.g., 2-digit CVV).
+
+ Enter more digits than required (e.g., 5-digit CVV).
+
+ Enter letters or special symbols in CVV.
+
+ Leave CVV blank and attempt payment.
+
+			7- Copy/Paste & Autofill Issues
+
+ Paste long strings — app should sanitize and trim to valid format.
+
+ Autofill inserts invalid or partial card numbers — should not cause app crash.
+
+ Copy/paste between fields (e.g., from expiry to CVV) — should be blocked or sanitized.
+
+			8- Network / API / Timeout Handling
+
+ Simulate network disconnection before submitting — app should show “Connection error” message.
+
+ Simulate slow network — app should show loading indicator, not freeze.
+
+ Server returns invalid or empty response — should display generic “Payment failed” error, not crash.
+
+ Retry option works correctly after error.
+
+
+			9- Security & Privacy
+
+ Input field masks digits after entry (e.g., **** **** **** 1234).
+
+ Field doesn’t allow copying or selecting text.
+
+ Logs or console do not expose full card number.
+
+ Payment form should not submit without HTTPS.
+
+			10- UI/UX Validation Errors
+
+ Error message is clearly visible and not cut off by UI elements.
+
+ Error disappears after entering valid data.
+
+ “Pay” or “Next” button remains disabled until all fields are valid.
+
+ Keyboard type is numeric on iOS (no alphabets shown).
+
+ App gracefully handles rotation (portrait/landscape) without losing data.

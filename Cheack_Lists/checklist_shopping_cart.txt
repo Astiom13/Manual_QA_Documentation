@@ -1,0 +1,88 @@
+ 			1 - Adding Products to the Cart
+
+
+ User can add a product to the cart from the product page.
+
+ User can add a product from the catalog/listing page.
+
+ Product is added to the cart immediately after clicking “Add to Cart” / “Buy”.
+
+ Cart icon counter updates after adding a product.
+
+ Adding the same product again increases the quantity instead of duplicating it.
+
+ Multiple different products can be added successfully.
+
+ Success message/notification appears after adding a product.
+
+
+			2- Cart Content Display
+
+ All added products are displayed with name, image, quantity, and price.
+
+ Total amount is calculated correctly.
+
+ Shipping cost (if applicable) is shown separately.
+
+ Discounts or promo codes are applied correctly.
+
+ Products remain in the cart after page refresh (session/local storage or user account).
+
+ Cart persists for non-logged users when they return to the site.
+
+			3- Quantity Update / Cart Refresh
+
+ User can change product quantity using “+” / “–” buttons or input field.
+
+ Total amount updates automatically when quantity changes.
+
+ Quantity cannot be less than 1 or greater than stock availability.
+
+ “Out of stock” message appears if product becomes unavailable.
+
+			4- Removing Products
+
+ User can remove a product from the cart.
+
+ Product disappears from the cart immediately after deletion.
+
+ When all products are removed, an empty cart message appears (“Your cart is empty”).
+
+			5- Navigation & Flow
+
+ “Proceed to Checkout” button redirects correctly to the checkout page.
+
+ “Continue Shopping” button leads back to the product catalog.
+
+ Clicking on a product name or image - redirects to its product page / opens modal window with product info.
+
+			6- Data Validation
+
+ Product prices match those displayed on the product page.
+
+ Currency symbol is correct (€, $, ₴, etc.).
+
+ Taxes, discounts, and fees are calculated accurately.
+
+ No negative or invalid numeric values appear in totals.
+
+			7- UI/UX VerificationCart icon is visible on all pages.
+
+ Cart item counter updates in real-time.
+
+ Messages for success or error are clear and user-friendly.
+
+ Layout doesn’t break with long product names or large quantities.
+
+ Mobile layout works properly on different screen sizes (Android/iOS).
+
+			8- Security & Session Handling
+
+Cart content remains after page reload.
+
+ Cart content is preserved after user login.
+
+ Cart data is not lost after session timeout (if designed to persist).
+
+ No unauthorized access to another user’s cart data.
+
